@@ -54,6 +54,17 @@ button:hover {
   color: white;
 }
 
+button:focus-visible{
+    outline: 3px solid white;
+    outline-offset: 2px;
+}
+
+
+.downloadButtons button:focus-visible{
+    outline: 3px solid rgb(22, 22, 22);
+    outline-offset: 2px;
+}
+
 .logoImage{
     padding: 0 20px;
 }
